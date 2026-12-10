@@ -1,0 +1,15 @@
+[
+ {
+  "slug": "prueba-2026",
+  "titulo": "Prueba de publicación",
+  "materia": "general",
+  "materia_nombre": "ATP",
+  "anio": 0,
+  "tipo": "Prueba",
+  "descripcion": "",
+  "fecha": "2026-12-10",
+  "archivos": {
+   "pdf": "prueba-2026/prueba-2026.pdf"
+  }
+ }
+]
