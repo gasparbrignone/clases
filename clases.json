@@ -1,1 +1,16 @@
-[]
+[
+ {
+  "slug": "cyd-repaso-craneo-columna-2026",
+  "titulo": "Cráneo y columna vertebral",
+  "materia": "cyd",
+  "materia_nombre": "Crecimiento y Desarrollo",
+  "anio": 1,
+  "tipo": "Clase de repaso",
+  "descripcion": "Repaso de Anatomía de Crecimiento y Desarrollo sobre cráneo, columna vertebral y sus articulaciones.",
+  "fecha": "2026-12-10",
+  "archivos": {
+   "pdf": "cyd-repaso-craneo-columna-2026/cyd-repaso-craneo-columna-2026.pdf",
+   "pptx": "cyd-repaso-craneo-columna-2026/cyd-repaso-craneo-columna-2026.pptx"
+  }
+ }
+]
